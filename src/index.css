@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #1A0B2E;
+  --color-surface: #2D1B4E;
+  --color-primary: #8B5FBF;
+  --color-accent: #FF6EC7;
+  --color-success: #00F5A0;
+  --color-warning: #FFB800;
+
+  /* Custom text colors need to be defined slightly differently or just specific utility classes */
+  /* Mapping nested colors like text-primary to convenient vars */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #C3A4E8;
+
+  --font-sans: Inter, sans-serif;
+  --backdrop-blur-xs: 2px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    @apply antialiased;
+  }
+}
